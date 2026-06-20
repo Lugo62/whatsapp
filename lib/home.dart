@@ -89,48 +89,7 @@ class Home extends StatelessWidget {
         ],
       ),
 
-      bottomNavigationBar: BottomNavigationBar(
-        onTap: (value) {},
-
-        backgroundColor: const Color.fromARGB(255, 255, 255, 255),
-        unselectedItemColor: const Color.fromARGB(255, 57, 57, 57),
-
-        selectedItemColor: const Color.fromARGB(255, 63, 146, 66),
-        showUnselectedLabels: true,
-
-        elevation: 3,
-
-        selectedLabelStyle: GoogleFonts.googleSans(fontWeight: FontWeight.bold),
-        unselectedLabelStyle: GoogleFonts.googleSans(
-          fontWeight: FontWeight.bold,
-        ),
-        selectedFontSize: 12,
-        unselectedFontSize: 12,
-        iconSize: 20,
-        items: [
-          BottomNavigationBarItem(icon: Icon(Icons.chat), label: "Chats"),
-          BottomNavigationBarItem(
-            icon: Icon(Icons.donut_large_rounded),
-            activeIcon: Container(
-              width: 60,
-              height: 60,
-              decoration: BoxDecoration(
-                color: Colors.lightGreen,
-                borderRadius: BorderRadius.circular(50),
-              ),
-            ),
-            label: "Updates",
-          ),
-          BottomNavigationBarItem(
-            icon: Icon(Icons.people_alt_outlined),
-            label: "Communities",
-          ),
-          BottomNavigationBarItem(
-            icon: Icon(Icons.phone_outlined),
-            label: "Calls",
-          ),
-        ],
-      ),
+      
 
       body: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
