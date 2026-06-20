@@ -168,7 +168,7 @@ class Home extends StatelessWidget {
               ),
 
               title: Text(
-                "Nivedha",
+                "Jay",
                 style: GoogleFonts.googleSans(fontWeight: FontWeight.bold),
               ),
 
@@ -192,7 +192,7 @@ class Home extends StatelessWidget {
               ),
 
               title: Text(
-                "Niya",
+                "Rahul",
                 style: GoogleFonts.googleSans(fontWeight: FontWeight.bold),
               ),
 

@@ -568,7 +568,7 @@ class Updates extends StatelessWidget {
                       ),
 
                       title: Text(
-                        "Nivedha",
+                        "Jay",
                         style: GoogleFonts.googleSans(
                           fontWeight: FontWeight.bold,
                         ),
@@ -593,7 +593,7 @@ class Updates extends StatelessWidget {
                       ),
 
                       title: Text(
-                        "Niya",
+                        "Rahul",
                         style: GoogleFonts.googleSans(
                           fontWeight: FontWeight.bold,
                         ),
@@ -633,7 +633,7 @@ class Updates extends StatelessWidget {
                       ),
 
                       title: Text(
-                        "Niya",
+                        "Rahul",
                         style: GoogleFonts.googleSans(
                           fontWeight: FontWeight.bold,
                         ),

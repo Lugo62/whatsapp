@@ -63,16 +63,12 @@ class Calls extends StatelessWidget {
         ],
       ),
 
-    
       body: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-         
           SingleChildScrollView(
             scrollDirection: Axis.horizontal,
-            padding: const EdgeInsets.symmetric(
-              horizontal: 25,
-            ),
+            padding: const EdgeInsets.symmetric(horizontal: 25),
             child: Row(
               children: [
                 _buildActionCircle(Icons.phone),
@@ -176,7 +172,7 @@ class Calls extends StatelessWidget {
             ),
 
             title: Text(
-              "Niya",
+              "Rahul",
               style: GoogleFonts.googleSans(
                 fontWeight: FontWeight.bold,
                 color: const Color.fromARGB(255, 37, 37, 37),
